@@ -1,0 +1,23 @@
+"""Constants.
+- `SCREEN_WIDTH: int`
+- `SCREEN_HEIGHT: int`
+- `SCREEN_WIDTH_INIT: int`
+- `SCREEN_HEIGHT_INIT: int`
+- `NUM_PARTICLES: int`
+- `PARTICLE_RADIUS: int`
+- `FPS: int`
+- `GRAVITY: float`
+- `MOUSE_REPEL_RADIUS: float`
+- `MOUSE_REPEL_STRENGTH: float`
+"""
+
+SCREEN_WIDTH: int = 800
+SCREEN_HEIGHT: int = 600
+SCREEN_WIDTH_INIT: int = SCREEN_WIDTH
+SCREEN_HEIGHT_INIT: int = SCREEN_HEIGHT
+NUM_PARTICLES: int = 1_000_000  # can scale higher
+PARTICLE_RADIUS: int = 10
+FPS: int = 60
+GRAVITY: float = 0.5
+MOUSE_REPEL_RADIUS: float = 30.0
+MOUSE_REPEL_STRENGTH: float = 2.0
